@@ -1,0 +1,12 @@
+Notenook-> specile file-> extension .ipynb
+in Notebook:
+Write code
+run code 
+see output
+Add notes,equation,images,charts-all in one place
+notebook used in datascience,ml,data anylsis etc
+notebook eq jupyter  Anconda- have prebuilt libraries installed of python.
+NumPy (Numerical Python) ek Python library hai jo numerical computing ke liye use hoti hai. Ye mainly arrays, matrices aur mathematical operations ko fast aur efficient banati hai.
+cell create karne keliye left side mai click karo then "B" ko click kar rakhe raho cells create ho jayega
+run kliye shift +enter
+shift+tab use for information pata karne keliye hota hai kisi bhi prebuild datatype ka
